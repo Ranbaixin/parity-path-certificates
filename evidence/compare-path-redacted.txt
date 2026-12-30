@@ -1,0 +1,3 @@
+con-ron: accepted 498 declarations, 2 axioms justified by the solution Solution.ndjson (3293 declarations accepted) (--verified)
+con-ron: theorem ParityRaw.uniform_iff justified by the solution
+con-ron: theorem ParityRaw.uncapped_iff justified by the solution

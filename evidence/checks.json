@@ -1,0 +1,138 @@
+{
+  "type": "local, offline",
+  "lean": "4.37.1",
+  "requested": [
+    "ParityRaw.uniform_iff",
+    "ParityRaw.uncapped_iff"
+  ],
+  "modules": {
+    "Challenge": {
+      "sha256": "237a5b366c639acbdee766b3ba779d3554b4e645d2895389072fc193c3d92d66",
+      "exit": 0,
+      "olean_sha256": "e7b38c6a2abd75351098c99e0a752c583bbf973d1a532a0092c1f41bdddab917",
+      "log_sha256": "d840321ec97027a1466dab00c884545a4a076e9055e6f6e5f4c1ce15ed8a6d14"
+    },
+    "ParityCover": {
+      "sha256": "258b9fc2cfdd0323fc444b12a95f9d1a1c94b3d1edba4c3a2da036e57bf6be16",
+      "exit": 0,
+      "olean_sha256": "07a5cbc173fbd67f3689106684fd0d19cffb53443c65b92ac1ef5f7ed7d9a898",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityForcing": {
+      "sha256": "d3dc255eab3c3879c70142eade7f0ab578bf889ea336438d9d6155fd24a9a9b7",
+      "exit": 0,
+      "olean_sha256": "2dfa9c3f4622fe52b378a597640f8f7bc91d9975472eef1e9d801b889524157a",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityGreedy": {
+      "sha256": "21970677b8124a2ca8d70f0f04215d0a74c3277132f19696dc7c615cda2e9335",
+      "exit": 0,
+      "olean_sha256": "a3c0e8f2b295adae9ec28908bdb26f99eb133cf3be841bab8499414b76e6dcf4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityLayerBound": {
+      "sha256": "db897023cad26c2a51cf476f2c10ca73b55e0e4fd0fd7fcb451bdd6290490462",
+      "exit": 0,
+      "olean_sha256": "5ef5bc92fc3b3e1043e995e9b0ef1461decc3f6a2effb65546b48f80a25fac10",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityLoopless": {
+      "sha256": "66a3cc423cfdfbc1771ebf0fc6fc60374ba0dc17fab53469b7431b955818ffad",
+      "exit": 0,
+      "olean_sha256": "838b3b7f85cbdd26b10fef1dc675d330913ee3fb2bd25725fce4af5227bd6ce2",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityModel": {
+      "sha256": "9be45781171a05041529b4171ffa7814c3481218bdf983cf3f82c9201064ae09",
+      "exit": 0,
+      "olean_sha256": "26e1eb87e6edcbc8ce2ac6825b809fd707094ec1f5c0890a4c29889951b43c6c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityObstruction": {
+      "sha256": "1b3a05a332b671aa5638a43683d6db7fbbcd8625b57e48ad4e05645b03a54327",
+      "exit": 0,
+      "olean_sha256": "c669ce2a46fb99c5f9363c2372fbc3f5a2067547b01416e2e03ed6eb2f0cb771",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityOddBlock": {
+      "sha256": "9ff2c1ca39030866ef5a1c266a3ee1b067b74f5100932eaf4c8da19bc1548f39",
+      "exit": 0,
+      "olean_sha256": "a54b818c1257e3e8a21bd45c81c91e115a406fe92e296c84052a7ad856568628",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityProject": {
+      "sha256": "6db96e8abeff39a0f76015ca4f58968af677dee272e08999ac4939e5afcf7a07",
+      "exit": 0,
+      "olean_sha256": "ed86fc871056572b6f43b3e48110862d9f764bd4094da60a71930b1a1ccfddc4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityRankSplit": {
+      "sha256": "cc912a7a3eda398babfac159cb5a3a443876d578bb94952b83b280577244b964",
+      "exit": 0,
+      "olean_sha256": "68afb3f9a3936117b6f8e08d4ccd6d4472d5b391f690bc101fc071a09d75c017",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParityRaw": {
+      "sha256": "aeefd4d166656c159c3e44749757509b05bbea5e7c7b90de0556fdc1911bdd4c",
+      "exit": 0,
+      "olean_sha256": "520cb0a0b46abc4c5988c3cff9ad7434bbc4b5a7f7228e442890ceab39de26ac",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ParitySharp": {
+      "sha256": "84d67a5d7f80f627bf4878662b6ed62ff2b95ddc2235e3cb3de80ec1151460ec",
+      "exit": 0,
+      "olean_sha256": "cb377aff84fd606182e99cb1258e725d2407246d8a9cf24a0acb0414ebb3bc1d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Solution": {
+      "sha256": "5751a40fd4b35f2fafe804c7ef78ebabff64a526fe9981bc1a690640a13c38a7",
+      "exit": 0,
+      "olean_sha256": "bb6e5d2ea361d39b7b2e06ea19627c056037528e1abb309b4c7674cd6125d392",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "kernels": {
+    "Challenge": {
+      "exit": 0,
+      "exe_sha256": "a626e6fcf946d8135f46f95571ff56922a715f5c61d8efce2f2e43541ab24b29",
+      "out_sha256": "326381dde8450e1efd86bb5d345d74165e2ebc9c0f9ef0388f1206bb8a15ed33",
+      "out_bytes": 1103648,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Solution": {
+      "exit": 0,
+      "exe_sha256": "a626e6fcf946d8135f46f95571ff56922a715f5c61d8efce2f2e43541ab24b29",
+      "out_sha256": "0081020cdf43ed3b326033cc08cd8c5f59e84bf542c706f91e0221e2c9e1de64",
+      "out_bytes": 21905277,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "conron": {
+      "exit": 0,
+      "exe_sha256": "3a2b67522350d9467ad317be632c4fec0205bd8a99b0b20ae49b737238919bb8",
+      "out_sha256": "f68041c6b52729a33d1133d366d5e26d741d3e99f6c11e73f9e60d8dbe7ae728",
+      "out_bytes": 49,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "leanchecker": {
+      "exit": 0,
+      "exe_sha256": "b3f36e63e548d8c673685ac63af585297ecb6de336cb326ab2300122a48c6253",
+      "out_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+      "out_bytes": 41,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lakepure": {
+      "exit": 0,
+      "exe_sha256": "9f17e82cc15a9b041196ed12899cee65db0791847a3777fbe1953d1aebaf7c9c",
+      "out_sha256": "9fd09d2d361b7b9d93f27e3c79a5b786dd2fc19ea25620546b576a4ae4c72639",
+      "out_bytes": 128,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compare": {
+      "exit": 0,
+      "exe_sha256": "3a2b67522350d9467ad317be632c4fec0205bd8a99b0b20ae49b737238919bb8",
+      "out_sha256": "40fdd0b60c574836ccdca25a180826f8dbc3eace529e2c980e37610a167a0f66",
+      "out_bytes": 314,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
