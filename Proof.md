@@ -98,7 +98,7 @@ Berg and Jordán [12, Theorem 1.4] study mixed connectivity with cut cost \(\ell
 
 The two-parity property inside a nonbipartite block is a special case of the group-labelled path results of Kawase, Kobayashi and Yamaguchi [13, Lemmas 4, 6–7 and Proposition 8]. Linear-time even-path search in undirected graphs is classical [14]. We include the path arguments because a parity-preserving walk can repeat a cut vertex. For example, a triangle attached only at the middle of a two-edge path supplies an odd walk between its ends, although their only simple path is even.
 
-Lochet et al. [15, Lemma 1.2 and §6.1] study lengths of paths modulo an integer between specified terminals after arc failures. Their bound counts retained vertices in a restricted class of directed graphs. In (1) we count edge identities and use both parities, all surviving pairs and one joint budget for vertices and edges.
+Lochet et al. [15, pp. 47:3–47:4, Lemma 1.2] study lengths of paths modulo an integer between specified terminals after arc failures. Their bound counts retained vertices in a restricted class of directed graphs. In (1) we count edge identities and use both parities, all surviving pairs and one joint budget for vertices and edges.
 
 ## 2. Small orders and lower bounds
 
@@ -439,7 +439,7 @@ The type comparison checks the two uniform size equivalences. The path recovery 
 
 1. Gil Kalai. [Hyperconnectivity of graphs](https://link.springer.com/article/10.1007/BF02582930). *Graphs and Combinatorics* **1** (1985), 65–79.
 2. Luis Crespo Ruiz and Francisco Santos. [Bar-and-joint rigidity on the moment curve coincides with cofactor rigidity on a conic](https://escholarship.org/content/qt7n514431/qt7n514431_noSplash_b6eed3ec5708c28d18d4282289f8a9bb.pdf#page=3). *Combinatorial Theory* **3**(1) (2023), article 15. See p. 3, Definition 1.3, pp. 5–6, Lemma 2.3, Definition 2.4 and Theorem 2.5, and [pp. 9–10, Lemma 4.7 and Corollary 4.9](https://escholarship.org/content/qt7n514431/qt7n514431_noSplash_b6eed3ec5708c28d18d4282289f8a9bb.pdf#page=9).
-3. Dániel Garamvölgyi, Bill Jackson and Tibor Jordán. [Sufficient conditions for bipartite rigidity, symmetric completability and hyperconnectivity of graphs](https://arxiv.org/pdf/2511.00298v2#page=2). arXiv:2511.00298v2 (2026), pp. 2–3, Lemma 1.1.
+3. Dániel Garamvölgyi, Bill Jackson, Tibor Jordán and Soma Villányi. [Sufficient conditions for bipartite rigidity, symmetric completability and hyperconnectivity of graphs](https://arxiv.org/pdf/2511.00298v2#page=2). arXiv:2511.00298v2 (2026), pp. 2–3, Lemma 1.1.
 4. Gil Kalai. [Algebraic shifting](https://math.huji.ac.il/~kalai/japan.pdf#page=14). See pp. 14–16, Theorems 2.1(2) and 2.2(7), and §§2.7–2.8.
 5. Guterman and Nevo. [Matroids arising from algebraic shifting](https://arxiv.org/pdf/2512.03294v1#page=3). arXiv:2512.03294v1 (2025), pp. 3–5, §2.2, Theorem 2.1(5,7) and Remark 3.2.
 6. Luis Crespo Ruiz. [Realizations of multiassociahedra via bipartite rigidity](https://arxiv.org/pdf/2303.15776v2#page=11). arXiv:2303.15776v2 (2023), p. 11, Lemma 3.5.
